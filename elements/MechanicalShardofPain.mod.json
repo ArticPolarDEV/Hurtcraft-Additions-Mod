@@ -1,0 +1,47 @@
+{
+  "_fv": 45,
+  "_type": "item",
+  "definition": {
+    "renderType": 0,
+    "texture": "coracao.dor-meio",
+    "customModelName": "Normal",
+    "customProperties": {},
+    "states": [],
+    "name": "Mechanical Shard of Pain",
+    "rarity": "EPIC",
+    "creativeTab": {
+      "value": "MATERIALS"
+    },
+    "stackSize": 1,
+    "enchantability": 0,
+    "useDuration": 0,
+    "toolType": 1.0,
+    "damageCount": 0,
+    "recipeRemainder": {
+      "value": ""
+    },
+    "destroyAnyBlock": false,
+    "immuneToFire": true,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "enableMeleeDamage": false,
+    "damageVsEntity": 0.0,
+    "specialInfo": [
+      "“Pulsing like a living engine",
+      "this fragment carries the cold ache of relentless engineering. Every gear and circuit hums with the weight of countless creations… and countless failures.”"
+    ],
+    "hasGlow": true,
+    "guiBoundTo": "<NONE>",
+    "inventorySize": 1,
+    "inventoryStackSize": 1,
+    "isFood": false,
+    "nutritionalValue": 4,
+    "saturation": 0.3,
+    "eatResultItem": {
+      "value": ""
+    },
+    "isMeat": false,
+    "isAlwaysEdible": false,
+    "animation": "none"
+  }
+}

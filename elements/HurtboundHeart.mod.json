@@ -1,0 +1,52 @@
+{
+  "_fv": 45,
+  "_type": "item",
+  "definition": {
+    "renderType": 0,
+    "texture": "coracao.dor-inteiro",
+    "customModelName": "Normal",
+    "customProperties": {},
+    "states": [],
+    "name": "Hurtbound Heart",
+    "rarity": "EPIC",
+    "creativeTab": {
+      "value": "MATERIALS"
+    },
+    "stackSize": 1,
+    "enchantability": 0,
+    "useDuration": 32,
+    "toolType": 1.0,
+    "damageCount": 0,
+    "recipeRemainder": {
+      "value": ""
+    },
+    "destroyAnyBlock": false,
+    "immuneToFire": true,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "enableMeleeDamage": false,
+    "damageVsEntity": 0.0,
+    "specialInfo": [
+      "“The apex of pain made manifest. Three paths",
+      "three sufferings",
+      "three essences forged into a single pulsing core. When held",
+      "the world no longer restrains you — yet every heartbeat whispers the cost of achieving the impossible.”"
+    ],
+    "hasGlow": true,
+    "guiBoundTo": "<NONE>",
+    "inventorySize": 9,
+    "inventoryStackSize": 1,
+    "onFinishUsingItem": {
+      "name": "HurtboundHeartProcedure"
+    },
+    "isFood": true,
+    "nutritionalValue": 100,
+    "saturation": 100.0,
+    "eatResultItem": {
+      "value": ""
+    },
+    "isMeat": false,
+    "isAlwaysEdible": true,
+    "animation": "eat"
+  }
+}
